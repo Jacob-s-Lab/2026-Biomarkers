@@ -244,10 +244,22 @@ Download and open the following PDF file (using sample 96 as an example):
 ---
 ### Trinucleotide Mutational Profile 
 Here shows the mutational signature result for `SRR13076396`. 
-Matching against the COSMIC v3.4 database yields **SBS5** (Cosine similarity = 0.899), **SBS40c** (0.856), and **SBS40a** (0.782) as the top three matches, indicating that the mutational composition of this dataset primarily reflects endogenous, age-related background signatures.
-<img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%"> \
+Matching against the COSMIC v3.4 database yields:
+- **SBS5** (Cosine similarity = 0.899)
+- **SBS40c** (0.856)
+- **SBS40a** (0.782)
+
+as the top three matches, indicating that the mutational composition of this dataset primarily reflects endogenous, age-related background signatures.
+
+<img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%">
+
 The matching result for `SRR13076390`, derived from the same specimen, differs slightly. 
-The total number of detected mutations is roughly twice that of `SRR13076396`. Despite the difference in total counts, the overall spectral profile and the top two signatures—**SBS5** (0.860) and **SBS40c** (0.803)—remain consistent; as for the third match shifting from SBS40a to **SBS92** (0.701), this reflects slight variations in mutation proportions introduced by different sequencing sources, which can alter the ranking among lower-ranked signatures with similar profiles.
+The total number of detected mutations is roughly twice that of `SRR13076396`. Despite the difference in total counts, the overall spectral profile and the top two signatures:
+- **SBS5** (0.860)
+- **SBS40c** (0.803)
+
+—remain consistent; as for the third match shifting from SBS40a to **SBS92** (0.701), this reflects slight variations in mutation proportions introduced by different sequencing sources, which can alter the ranking among lower-ranked signatures with similar profiles.
+
 <img src="https://hackmd.io/_uploads/B1cTq5vlXx.png" width="90%">
 
 > **COSMIC v3.4 Mutational Signature IDs & Proposed Aetiologies** 
@@ -499,11 +511,23 @@ head 96_mutation_counts.tsv
 
 ---
 ### 三核苷酸突變分布圖 
-這是 `SRR13076396` 的 Mutational signature 結果。
-與 COSMIC v3.4 資料庫比對後，相似度最高的前三名分別為 **SBS5**（Cosine similarity = 0.899）、**SBS40c**（0.856）與 **SBS40a**（0.782），顯示該資料集的突變組成主要反映內源性、與年齡累積相關的背景突變特徵。
-<img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%"> \
+下圖為 `SRR13076396` 的 Mutational signature 結果。
+與 COSMIC v3.4 資料庫比對後，相似度最高的前三名分別為：
+- **SBS5**（Cosine similarity = 0.899）
+- **SBS40c**（0.856）
+- **SBS40a**（0.782）
+
+顯示該資料集的突變組成主要反映內源性、與年齡累積相關的背景突變特徵。
+
+<img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%">
+
 來自同一檢體的 `SRR13076390` 比對結果略有不同，偵測到的整體突變數量約為 `SRR13076396` 的兩倍。
-儘管總量有差異，兩者的整體圖譜輪廓以及前兩名特徵 **SBS5** (0.860)與 **SBS40c** (0.803）依然維持一致；至於第三名由 SBS40a 變為 **SBS92**（0.701），則反映不同定序來源造成的微幅突變比例差異，會讓排名較後的相似 signature 產生排序變動。
+儘管總量有差異，兩者的整體圖譜輪廓以及前兩名特徵：
+- **SBS5** (0.860)
+- **SBS40c** (0.803）
+
+依然維持一致；至於第三名由 SBS40a 變為 **SBS92**（0.701），則反映不同定序來源造成的微幅突變比例差異，會讓排名較後的相似 signature 產生排序變動。
+
 <img src="https://hackmd.io/_uploads/B1cTq5vlXx.png" width="90%">
 
 > **COSMIC v3.4 突變特徵編號與推測成因** 
