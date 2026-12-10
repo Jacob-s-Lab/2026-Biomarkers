@@ -39,8 +39,13 @@ Language：[EN](#fantastic-genomic-biomarkers-and-where-to-find-them-practical-c
 
 #### What is `vcf2maf`?
 
-`vcf2maf` is a tool that converts Variant Call Format (VCF) files into Mutation Annotation Format (MAF) files for downstream analysis and visualization.
+`vcf2maf` is a tool that converts **Variant Call Format (VCF)** files into **Mutation Annotation Format (MAF)** files for downstream analysis and visualization.
 More details: [vcf2maf - GitHub Repository](https://github.com/mskcc/vcf2maf)
+
+#### What are the differences between VCF and MAF?
+<img width="750" alt="VCF-format" src="https://github.com/user-attachments/assets/f0cf81c5-36b0-4eea-9a73-90ce0c7e0ada" />
+<img width="750" alt="MAF-format" src="https://github.com/user-attachments/assets/f1821de1-5e7f-4782-9095-007e57ceb2c1" />
+
 
 #### 1-1. Modify the required parameters in `vcf2maf.sh`.
 
@@ -238,9 +243,11 @@ Download and open the following PDF file (using sample 96 as an example):
 
 ---
 ### Trinucleotide Mutational Profile 
-Here shows the mutational signature result for `SRR13076396`. Matching against the COSMIC v3.4 database yields **SBS5** (Cosine similarity = 0.899), **SBS40c** (0.856), and **SBS40a** (0.782) as the top three matches, indicating that the mutational composition of this dataset primarily reflects endogenous, age-related background signatures.
+Here shows the mutational signature result for `SRR13076396`. 
+Matching against the COSMIC v3.4 database yields **SBS5** (Cosine similarity = 0.899), **SBS40c** (0.856), and **SBS40a** (0.782) as the top three matches, indicating that the mutational composition of this dataset primarily reflects endogenous, age-related background signatures.
 <img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%"> \
-The matching result for `SRR13076390`, derived from the same specimen, differs slightly. The total number of detected mutations is roughly twice that of `SRR13076396`. Despite the difference in total counts, the overall spectral profile and the top two signatures—**SBS5** (0.860) and **SBS40c** (0.803)—remain consistent; as for the third match shifting from SBS40a to **SBS92** (0.701), this reflects slight variations in mutation proportions introduced by different sequencing sources, which can alter the ranking among lower-ranked signatures with similar profiles.
+The matching result for `SRR13076390`, derived from the same specimen, differs slightly. 
+The total number of detected mutations is roughly twice that of `SRR13076396`. Despite the difference in total counts, the overall spectral profile and the top two signatures—**SBS5** (0.860) and **SBS40c** (0.803)—remain consistent; as for the third match shifting from SBS40a to **SBS92** (0.701), this reflects slight variations in mutation proportions introduced by different sequencing sources, which can alter the ranking among lower-ranked signatures with similar profiles.
 <img src="https://hackmd.io/_uploads/B1cTq5vlXx.png" width="90%">
 
 > **COSMIC v3.4 Mutational Signature IDs & Proposed Aetiologies** 
@@ -286,6 +293,11 @@ The matching result for `SRR13076390`, derived from the same specimen, differs s
 `vcf2maf` 是一個將 Variant Call Format (VCF) 檔案轉換為 Mutation Annotation Format (MAF) 檔案的工具，以利後續的資料分析與視覺化。
 
 詳細資訊：[vcf2maf - GitHub Repository](https://github.com/mskcc/vcf2maf)
+
+
+#### VCF 與 MAF 有什麼差異？
+<img width="750" alt="VCF-format" src="https://github.com/user-attachments/assets/f0cf81c5-36b0-4eea-9a73-90ce0c7e0ada" />
+<img width="750" alt="MAF-format" src="https://github.com/user-attachments/assets/f1821de1-5e7f-4782-9095-007e57ceb2c1" />
 
 #### 1-1. 修改 `vcf2maf.sh` 中所需的參數。
 
@@ -487,9 +499,11 @@ head 96_mutation_counts.tsv
 
 ---
 ### 三核苷酸突變分布圖 
-這是 `SRR13076396` 的 Mutational signature 結果。與 COSMIC v3.4 資料庫比對後，相似度最高的前三名分別為 **SBS5**（Cosine similarity = 0.899）、**SBS40c**（0.856）與 **SBS40a**（0.782），顯示該資料集的突變組成主要反映內源性、與年齡累積相關的背景突變特徵。
+這是 `SRR13076396` 的 Mutational signature 結果。
+與 COSMIC v3.4 資料庫比對後，相似度最高的前三名分別為 **SBS5**（Cosine similarity = 0.899）、**SBS40c**（0.856）與 **SBS40a**（0.782），顯示該資料集的突變組成主要反映內源性、與年齡累積相關的背景突變特徵。
 <img src="https://hackmd.io/_uploads/H1zshS6yXl.png" width="90%"> \
-來自同一檢體的 `SRR13076390` 比對結果略有不同，偵測到的整體突變數量約為 `SRR13076396` 的兩倍。儘管總量有差異，兩者的整體圖譜輪廓以及前兩名特徵 **SBS5** (0.860)與 **SBS40c** (0.803）依然維持一致；至於第三名由 SBS40a 變為 **SBS92**（0.701），則反映不同定序來源造成的微幅突變比例差異，會讓排名較後的相似 signature 產生排序變動。
+來自同一檢體的 `SRR13076390` 比對結果略有不同，偵測到的整體突變數量約為 `SRR13076396` 的兩倍。
+儘管總量有差異，兩者的整體圖譜輪廓以及前兩名特徵 **SBS5** (0.860)與 **SBS40c** (0.803）依然維持一致；至於第三名由 SBS40a 變為 **SBS92**（0.701），則反映不同定序來源造成的微幅突變比例差異，會讓排名較後的相似 signature 產生排序變動。
 <img src="https://hackmd.io/_uploads/B1cTq5vlXx.png" width="90%">
 
 > **COSMIC v3.4 突變特徵編號與推測成因** 
